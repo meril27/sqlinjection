@@ -23,29 +23,33 @@ Open terminal and try execute some kali linux commands
 
 SQL Injection is a sort of infusion assault that makes it conceivable to execute malicious SQL statements. These statements control a database server behind a web application. Assailants can utilize SQL Injection vulnerabilities to sidestep application safety efforts. They can circumvent authentication and authorization of a page or web application and recover the content of the whole SQL database. 
 Identify IP address using ifconfig in Metasploitable2
-#OUTPUT
+## OUTPUT
 
-Use the above ip address to access the apache webserver of Metasploitable2 from kali/parrot linux. In Kali Linux use the ip address in a web browser.
+<img width="699" height="316" alt="image" src="https://github.com/user-attachments/assets/0395b2fb-7815-4752-8351-d5a1e527c329" />
+
+
+Use the above ip address to access the apache webserver of Metasploitable2 from kali/parrot linux. In Kali Linux use the ip address in a web browser. Select Multidae from the menu listed as shown above. The page is displayed as below:
 ##  OUTPUT
 
-
-Select Multidae from the menu listed as shown above. The page is displayed as below:
-##  OUTPUT
-
+<img width="559" height="387" alt="image" src="https://github.com/user-attachments/assets/53bc43b3-e89b-46f1-9077-6e15963cd5fd" />
 
 
 Click on the menu Login/Register and register for an account
 ##  OUTPUT
 
+<img width="720" height="216" alt="image" src="https://github.com/user-attachments/assets/1e197cbf-6358-41dd-a9c5-9e157150f3d6" />
 
 
 Click on the link “Please register here”
 ##  OUTPUT
 
+<img width="952" height="845" alt="image" src="https://github.com/user-attachments/assets/2af73b2f-b971-4651-8942-e63f9d724127" />
 
 
 Click on “Create Account” to display the following page:
 ##  OUTPUT
+
+<img width="718" height="209" alt="image" src="https://github.com/user-attachments/assets/71c123d9-6ea0-4a44-a361-718b292b738b" />
 
 
 The login structure we will use in our examples is straightforward. It contains two input fields (username and password), which are both vulnerable. The back-end content creates a query to approve the username and secret key given by the client. Here is an outline of the page rationale:
@@ -55,11 +59,14 @@ The login structure we will use in our examples is straightforward. It contains 
  For the username put “ganesh” or “anything” and for the password put (anything’ or ‘1’=’1) or (admin’ or ‘1’=’1) then try to log in, and you’ll be presented with an admin login page.
 ##  OUTPUT
 
+<img width="952" height="845" alt="image" src="https://github.com/user-attachments/assets/9c8cb336-b9a8-4001-b421-5ee9fb0d7a13" />
+
 
 
 Click “Login”. The logged in page will show as below:
 ##  OUTPUT
 
+<img width="718" height="209" alt="image" src="https://github.com/user-attachments/assets/ec8fd8bf-caeb-401c-9a7c-b5acfee70f8c" />
 
 
 If error faced in registration follow the following steps in metasploitable 2:
