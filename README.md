@@ -28,28 +28,41 @@ Identify IP address using ifconfig in Metasploitable2
 <img width="699" height="316" alt="image" src="https://github.com/user-attachments/assets/0395b2fb-7815-4752-8351-d5a1e527c329" />
 
 
-Use the above ip address to access the apache webserver of Metasploitable2 from kali/parrot linux. In Kali Linux use the ip address in a web browser. Select Multidae from the menu listed as shown above. The page is displayed as below:
+Use the above ip address to access the apache webserver of Metasploitable2 from kali/parrot linux. In Kali Linux use the ip address in a web browser. 
+
 ##  OUTPUT
 
-<img width="559" height="387" alt="image" src="https://github.com/user-attachments/assets/53bc43b3-e89b-46f1-9077-6e15963cd5fd" />
+Select Multidae from the menu listed as shown above. The page is displayed as below:
 
+
+
+##  OUTPUT
+
+<img width="986" height="502" alt="image" src="https://github.com/user-attachments/assets/5adaa410-c33f-4d3d-a9e9-ece6eb6266c2" />
 
 Click on the menu Login/Register and register for an account
-##  OUTPUT
 
-<img width="720" height="216" alt="image" src="https://github.com/user-attachments/assets/1e197cbf-6358-41dd-a9c5-9e157150f3d6" />
+## OUTPUT
+
+<img width="898" height="270" alt="image" src="https://github.com/user-attachments/assets/54c600b9-2630-4715-a273-b4886dcf7224" />
+
 
 
 Click on the link “Please register here”
+
 ##  OUTPUT
 
-<img width="952" height="845" alt="image" src="https://github.com/user-attachments/assets/2af73b2f-b971-4651-8942-e63f9d724127" />
+
+
+<img width="835" height="743" alt="image" src="https://github.com/user-attachments/assets/8e2de1ca-7600-4620-a2aa-7cb6da973650" />
 
 
 Click on “Create Account” to display the following page:
-##  OUTPUT
 
-<img width="718" height="209" alt="image" src="https://github.com/user-attachments/assets/71c123d9-6ea0-4a44-a361-718b292b738b" />
+## OUTPUT
+
+<img width="717" height="207" alt="image" src="https://github.com/user-attachments/assets/ae8677f1-6f71-4798-a58e-4101b8f7d6e3" />
+
 
 
 The login structure we will use in our examples is straightforward. It contains two input fields (username and password), which are both vulnerable. The back-end content creates a query to approve the username and secret key given by the client. Here is an outline of the page rationale:
@@ -59,14 +72,15 @@ The login structure we will use in our examples is straightforward. It contains 
  For the username put “ganesh” or “anything” and for the password put (anything’ or ‘1’=’1) or (admin’ or ‘1’=’1) then try to log in, and you’ll be presented with an admin login page.
 ##  OUTPUT
 
-<img width="952" height="845" alt="image" src="https://github.com/user-attachments/assets/9c8cb336-b9a8-4001-b421-5ee9fb0d7a13" />
+
 
 
 
 Click “Login”. The logged in page will show as below:
 ##  OUTPUT
 
-<img width="718" height="209" alt="image" src="https://github.com/user-attachments/assets/ec8fd8bf-caeb-401c-9a7c-b5acfee70f8c" />
+<img width="717" height="207" alt="image" src="https://github.com/user-attachments/assets/bdf926f1-eee4-4ed7-8d85-582c75d78ed8" />
+
 
 
 If error faced in registration follow the following steps in metasploitable 2:
@@ -82,11 +96,14 @@ Type msfadmin when prompted for the root password.
 Once nano opens config.inc file, look for the line $dbname = ‘metasploit’ as shown in Figure  below:
 ##  OUTPUT
 
+<img width="842" height="733" alt="image" src="https://github.com/user-attachments/assets/ca368058-d20f-46bf-a4fa-875b97280065" />
+
 
 Replace ‘metasploit’ with ‘owasp10’ and make sure the lines end with semicolon ; as shown in Figure
 ##  OUTPUT
 
 
+<img width="842" height="742" alt="image" src="https://github.com/user-attachments/assets/bce36f33-6672-4e56-b0f2-250d617bf989" />
 
 
 Save and exit the config.inc
@@ -97,12 +114,14 @@ sudo /etc/init.d/apache2 reload
 ##  OUTPUT
 
 
+<img width="547" height="35" alt="image" src="https://github.com/user-attachments/assets/f251961b-fd07-403a-b37a-ecbff1184cd4" />
 
 
 # Reset Mutillidae database
 Refresh the page then clicking on the Reset DB menu option to reset the Mutillidae database [Figure ]. Click OK when prompted.
 ##  OUTPUT
 
+<img width="842" height="707" alt="image" src="https://github.com/user-attachments/assets/ea9efc86-fe6b-4f42-afcf-ca31880360c6" />
 
 
 
@@ -110,18 +129,22 @@ Refresh the page then clicking on the Reset DB menu option to reset the Mutillid
 # Test the new configuration
 Alright. Now is time to test if we managed to fix the database issue. Go ahead and register a new account on the Mutillidae webpage.
 
- The Mutillidae database error no longer appears 
-#OUTPUT
-
+The Mutillidae database error no longer appears 
 
 
 Now after logging out you will see the login page. In the login page give ganesh’ # (myusername). You can see the page now enters into the administrator page as before when giving the password.
-#OUTPUT
+## OUTPUT
+
+
+
+<img width="842" height="452" alt="image" src="https://github.com/user-attachments/assets/44126861-1669-44f2-8eea-310f75e501aa" />
 
 
 Click the login button and you will see it enter into the administrator page.
-#OUTPUT
+## OUTPUT
 
+
+<img width="846" height="747" alt="image" src="https://github.com/user-attachments/assets/c267f132-0f43-461f-a6f6-c17fa9fdedd8" />
 
 
 ## Union-based SQL injection
@@ -133,9 +156,15 @@ After logging out, Now choose the menu as shown below:
 ##  OUTPUT
 
 
+<img width="537" height="455" alt="image" src="https://github.com/user-attachments/assets/0e97c78f-ea19-43c2-9306-626853aefdac" />
+
+
 
 From this point, all our attack vectors will be performed in the URL section of the page using the Union-Based technique.There are two different ways to discover how many columns are selected by the original query. The first is to infuse an “ORDER BY” statement indicating a column number. Given the column number specified is higher than the number of columns in the “SELECT” statement, an error will be returned.
 ##  OUTPUT
+
+
+<img width="831" height="742" alt="image" src="https://github.com/user-attachments/assets/c9682063-1569-491a-a525-1ec16f173925" />
 
 
 
@@ -144,6 +173,8 @@ Since we do not know the number of columns, we start at 1. To find the exact amo
 The browser url of this info page need to be modified with the url as below:
 ##  OUTPUT
 
+
+<img width="837" height="806" alt="image" src="https://github.com/user-attachments/assets/557f6377-0685-4a44-b899-ebb39986feaf" />
 
 
 
@@ -154,8 +185,10 @@ After adding the order by 6 into the existing url , the following error statemen
 
 
 When we ordered by 5, it worked and displayed some information. It means there are five columns that we can work with. Following screenshot shows that the url modified to have statement added with ordered by 5 replacing 6.
-#OUTPUT
+## OUTPUT
 
+
+<img width="837" height="811" alt="image" src="https://github.com/user-attachments/assets/aa071fce-0da1-4df3-9735-357affed584a" />
 
 
 
@@ -163,11 +196,15 @@ When we ordered by 5, it worked and displayed some information. It means there a
 ##  OUTPUT
 
 
+<img width="840" height="802" alt="image" src="https://github.com/user-attachments/assets/0a3c20bd-8a71-49ac-91ea-e91b8af8e014" />
+
 
 
 Instead of using the "order by" option, let’s use the "union select" option and provide all five columns. Ex: (union select 1,2,3,4,5).
 ##  OUTPUT
 
+
+<img width="837" height="812" alt="image" src="https://github.com/user-attachments/assets/2be82863-afdb-4ce0-a97a-f34fd5c75c8f" />
 
 
 As given in the screenshot below columns 2,3,4 are usable in which we can substitute any sql commands to extract necessary information.
@@ -182,6 +219,8 @@ Now we will substitute some few commands like database(), user(), version() to o
 ##  OUTPUT
 
 
+<img width="837" height="810" alt="image" src="https://github.com/user-attachments/assets/fcc2ab70-7bd1-4133-8b65-0e3558c84586" />
+
 
 The url when executed, we obtain the necessary information about the database name owasp10, username as root@localhost and version as 5.0.51a-3ubuntu5.
 In MySQL, the table “information_schema.tables” contains all the metadata identified with table items. Below is listed the most useful information on this table.
@@ -190,6 +229,9 @@ Replace the query in the url with the following one:
 union select 1,table_name,null,null,5 from information_schema.tables where table_schema = ‘owasp10’
 ##  OUTPUT
 
+
+
+<img width="837" height="741" alt="image" src="https://github.com/user-attachments/assets/dc347071-d330-479f-a290-417995c1ce5b" />
 
 
 
@@ -203,11 +245,12 @@ In MySQL, the table “information_schema.columns” gives data about columns in
 Ex: (union select 1,colunm_name,null,null,5 from information_schema.columns where table_name = ‘accounts’).
 
 Here we are trying to extract column names from the “accounts” table.
-##  OUTPUT
-
-
 
 The column names of the accounts is displayed below for the following url:
+
+
+<img width="840" height="810" alt="image" src="https://github.com/user-attachments/assets/e97c08f1-5b6d-4c65-8741-8cf4ee1eac8f" />
+
 
 
 Once we discovered all available column names, we can extract information from them by just adding those column names in our query sentence.
@@ -215,6 +258,7 @@ Once we discovered all available column names, we can extract information from t
 Ex: (union select 1,username,password,is_admin,5 from accounts).
 ##  OUTPUT
 
+<img width="837" height="803" alt="image" src="https://github.com/user-attachments/assets/521153b7-0b48-4c83-bf4d-a20d88c3c434" />
 
 
 ## Reading and writing files on the web-server
@@ -224,6 +268,10 @@ Ex: (union select null,load_file(‘/etc/passwd’),null,null,null).
 
 
 ##  OUTPUT
+
+<img width="835" height="742" alt="image" src="https://github.com/user-attachments/assets/b8d9e0c9-b6d1-44be-8ca0-591b5e8edfc0" />
+
+
 
 
 ## RESULT:
